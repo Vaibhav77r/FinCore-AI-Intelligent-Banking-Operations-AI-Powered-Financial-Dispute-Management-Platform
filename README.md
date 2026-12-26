@@ -1,0 +1,2 @@
+# BankPilot-AI-Intelligent-Banking-Operations-AI-Powered-Financial-Dispute-Management-Platform
+AI-powered banking operations platform featuring intelligent dispute resolution, double-entry accounting, explainable fraud risk detection, policy-based RAG, role-based access control and real-time notifications. Built with Java 21, Spring Boot, React, TypeScript, PostgreSQL and Python ML using synthetic financial data.
